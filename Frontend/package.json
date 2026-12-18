@@ -1,5 +1,5 @@
 {
-  "name": "p-project",
+  "name": "frontend",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -22,6 +22,7 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.8",
     "globals": "^17.15.0",
+    "tailwindcss": "^3.4.19",
     "vite": "^8.4.3"
   }
 }
